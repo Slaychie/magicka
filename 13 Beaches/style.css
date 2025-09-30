@@ -1,0 +1,42 @@
+/* FONTS  */
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink:wght@100..900&display=swap');
+
+
+
+
+
+.flex .col{
+    flex-direction: column;
+    align-items: center;
+}
+
+.flex{
+    display: flex;
+}
+
+.socialdistance{
+    justify-content: space-between;
+}
+
+.start{
+    justify-content: start;
+}
+
+#image{
+    flex: 1;
+    max-width: 100%;
+    height: auto;
+}
+
+#header{
+    padding: 20px;
+    background-color: rgb(116, 116, 168);
+    
+    font-family: "Bitcount", sans-serif;
+    color: white;
+}
+
+#logo{
+    font-size: 2em;
+    color: rgb(213, 239, 127);
+}
